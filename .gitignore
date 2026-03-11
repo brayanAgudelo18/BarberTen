@@ -4,6 +4,7 @@ node_modules/
 # Build
 dist/
 dist-ssr/
+# docs/ está en el repo para GitHub Pages (no ignorar)
 
 # Local env
 .env
